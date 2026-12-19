@@ -11,7 +11,7 @@
 [![Node.js](https://img.shields.io/badge/runtime-Node.js%2018%2B-339933.svg)](https://nodejs.org)
 [![PostgreSQL](https://img.shields.io/badge/database-PostgreSQL-4169e1.svg)](https://postgresql.org)
 
-[Live Demo](https://dashboard-two-bice-3g9ewrov9e.vercel.app) · [Analytics Docs](./docs/ANALYTICS.md) · [Deploy Guide](./docs/deployment/QUICK_DEPLOY.md)
+[Live Demo](https://lnkd.in/g4R5qkWt) · [Analytics Docs](./docs/ANALYTICS.md) · [Deploy Guide](./docs/deployment/QUICK_DEPLOY.md) . [live at](https://dashboard-two-bice-3g9ewrov9e.vercel.app/dashboard)
 
 </div>
 
